@@ -8,7 +8,14 @@ layout: compress
   <head>
     {% include head.html %}
     {% include head/custom.html %}
+    {% comment %}
+      Opening animation: switched off for now (December 2026).
+      The original 1.75-second version is kept unchanged in
+      _includes/site-intro.html and assets/js/site-intro.js.
+      To bring it back, delete the comment and endcomment lines around the
+      include line below, leaving that include line in place.
     {% include site-intro.html %}
+    {% endcomment %}
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>

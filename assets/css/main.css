@@ -309,3 +309,15 @@ figcaption { margin-top:12px; font-size:15px; line-height:1.5; color:#454e5c; }
 /* Co-first authors: dark mathematical asterisks, with a quiet explanatory note. */
 .publication-co-first-marker { color:var(--ink); font-weight:700; font-size:.8em; line-height:0; vertical-align:super; }
 .publications-intro .publication-co-first-note { margin-top:6px; font-size:14px; line-height:1.6; }
+
+/* Research themes: selected papers stacked one per line, with a quiet note naming accepting venues. */
+.research-topic .research-papers { flex-direction:column; align-items:flex-start; row-gap:3px; list-style:none; padding:0; }
+.research-papers > li { margin:0; padding:0; max-width:100%; }
+.paper-accepted { color:var(--muted); }
+.paper-accepted__sep { margin-right:5px; }
+.paper-accepted__venue { color:var(--navy); white-space:nowrap; }
+@media(max-width:640px) {
+ .research-topic .research-papers { row-gap:8px; }
+ .paper-accepted { flex-basis:100%; line-height:1.5; }
+ .paper-accepted__sep { display:none; }
+}

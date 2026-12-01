@@ -3,7 +3,7 @@ permalink: /oot-and-aboot/
 title: "Oot and Aboot"
 ---
 
-<p class="gallery-description">I'm Canadian. <span class="canadian-emojis" role="img" aria-label="Maple leaf, hockey stick, and beaver">🍁 🏒 🦫</span> Since moving to the US, I've learned that Americans think we say "oot and aboot." For the record, it's more like "oat and aboat" — but I won't fight it.</p>
+<p class="gallery-description">I'm Canadian. <span class="canadian-emojis" role="img" aria-label="Maple leaf, hockey stick, and beaver">🍁 🏒 🦫</span> A common misconception is that we say "oot and aboot." It's more like "oat and aboat" — but I won't fight it.</p>
 
 {% comment %}
 Pending owner-supplied image files (the Instagram pages did not return usable
@@ -22,11 +22,17 @@ images are available; do not replace them with unrelated photos or broken embeds
 {% endcomment %}
 
 <div class="photo-gallery">
+{% comment %}
+The three 2026 conference talks share one row so the existing photo pairs stay intact.
+{% endcomment %}
 <div class="gallery-row">
-<figure style="--image-ratio:1.991968">{% include responsive-image.html id="tqc26" alt="TQC26 talk in Sherbrooke" sizes="(max-width: 359px) calc(100vw - 40px), (max-width: 640px) calc(100vw - 48px), (max-width: 824px) calc(51.27033vw - 45.11789px), (max-width: 923px) calc(51.27033vw - 45.11789px), 428.62px" loading="eager" %}
+<figure style="--image-ratio:1.333333">{% include responsive-image.html id="pqtc26" alt="PQTC26 invited talk at Princeton" sizes="(max-width: 359px) calc(100vw - 40px), (max-width: 640px) calc(100vw - 48px), (max-width: 824px) calc(25.54984vw - 28.61582px), (max-width: 923px) calc(25.54984vw - 28.61582px), 207.46px" loading="eager" %}
+<figcaption>PQTC26 Invited Talk, Princeton<time class="photo-date" datetime="2026-10-22">22 Oct 2026</time></figcaption>
+</figure>
+<figure style="--image-ratio:1.991968">{% include responsive-image.html id="tqc26" alt="TQC26 talk in Sherbrooke" sizes="(max-width: 359px) calc(100vw - 40px), (max-width: 640px) calc(100vw - 48px), (max-width: 824px) calc(38.17084vw - 42.75134px), (max-width: 923px) calc(38.17084vw - 42.75134px), 309.95px" loading="eager" %}
 <figcaption>TQC26 Talk, Sherbrooke — officially for the talks, really for the poutine.<time class="photo-date" datetime="2026-09-02">2 Sep 2026</time></figcaption>
 </figure>
-<figure style="--image-ratio:1.893258">{% include responsive-image.html id="qec26" alt="QEC26 talk in Santa Barbara" sizes="(max-width: 359px) calc(100vw - 40px), (max-width: 640px) calc(100vw - 48px), (max-width: 824px) calc(48.72967vw - 42.88211px), (max-width: 923px) calc(48.72967vw - 42.88211px), 407.38px" loading="eager" %}
+<figure style="--image-ratio:1.893258">{% include responsive-image.html id="qec26" alt="QEC26 talk in Santa Barbara" sizes="(max-width: 359px) calc(100vw - 40px), (max-width: 640px) calc(100vw - 48px), (max-width: 824px) calc(36.27932vw - 40.63284px), (max-width: 923px) calc(36.27932vw - 40.63284px), 294.59px" loading="eager" %}
 <figcaption>QEC26 Talk, Santa Barbara — hosted by Google. Good talks, better tacos.<time class="photo-date" datetime="2026-06-11">11 Jun 2026</time></figcaption>
 </figure>
 </div>

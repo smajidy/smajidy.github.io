@@ -280,3 +280,14 @@ quantum-connections-2024:
     width: 480
   - path: /images/optimized/quantum-connections-2024-750.webp
     width: 750
+pqtc26:
+  width: 2048
+  height: 1536
+  src: /images/optimized/pqtc26-960.webp
+  variants:
+  - path: /images/optimized/pqtc26-480.webp
+    width: 480
+  - path: /images/optimized/pqtc26-960.webp
+    width: 960
+  - path: /images/optimized/pqtc26-1440.webp
+    width: 1440

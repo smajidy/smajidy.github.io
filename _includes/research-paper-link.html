@@ -1,4 +1,6 @@
 {%- assign paper = site.data.publications | where: 'id', include.id | first -%}
 {%- assign arxiv_url = 'https://arxiv.org/abs/' | append: paper.arxiv_id -%}
 {%- assign primary_url = paper.journal_url | default: arxiv_url -%}
-<span class="evidence-link"><a href="{{ primary_url }}">{{ include.label }}</a>{% if include.status %} <span class="link-context">({% if paper.status == 'published' %}{{ paper.venue_short }}{% else %}preprint{% endif %}, {{ paper.year }})</span>{% endif %}</span>
+{%- comment -%} Optional accepted="QEC 2026, TQC 2026": a quiet note naming the venues that accepted the work. {%- endcomment -%}
+{%- assign accepted_venues = nil -%}{%- if include.accepted -%}{%- assign accepted_venues = include.accepted | split: ', ' -%}{%- endif -%}
+<span class="evidence-link"><a href="{{ primary_url }}">{{ include.label }}</a>{% if include.status %} <span class="link-context">({% if paper.status == 'published' %}{{ paper.venue_short }}{% else %}preprint{% endif %}, {{ paper.year }})</span>{% endif %}{% if accepted_venues %} <span class="paper-accepted"><span class="paper-accepted__sep" aria-hidden="true">·</span> Accepted at {% for venue in accepted_venues %}{% unless forloop.first %}{% if forloop.last %} and {% else %}, {% endif %}{% endunless %}<span class="paper-accepted__venue">{{ venue | escape }}</span>{% endfor %}</span>{% endif %}</span>

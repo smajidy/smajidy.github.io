@@ -30,10 +30,10 @@ selected-paper links, publication status/year metadata, and section ordering.
 <p>
 What is the minimum cost of protecting and manipulating logical quantum information? I work broadly on reducing the overhead of quantum error correction, from the design of codes and logical operations to syndrome extraction and fault-tolerant architectures. One direction is a gate-first approach to code design: rather than choosing a code and accepting the logical operations it supports, I design codes around the computations they must perform. Our <em>phantom codes</em> illustrate one extreme, implementing in-block entangling gates through classically tracked relabellings, without applying physical gates. This raises a broader question: how much logical computation can be performed with such simple operations, and how large must the code be? Our work on automorphism gates answers this for single-qubit Clifford gates and qubit permutations on stabilizer codes: we establish their maximum logical power, construct codes attaining it, and derive tight bounds on the required number of physical qubits.
 </p>
-<div class="research-links" aria-label="Selected quantum error correction work">
-{% include research-paper-link.html id="phantom-codes" label="Phantom codes" status=true %}
-{% include research-paper-link.html id="automorphism-gates" label="Automorphism gates" status=true %}
-</div>
+<ul class="research-links research-papers" aria-label="Selected quantum error correction work">
+<li>{% include research-paper-link.html id="phantom-codes" label="Phantom codes" status=true accepted="QEC 2026, TQC 2026" %}</li>
+<li>{% include research-paper-link.html id="automorphism-gates" label="The limit of automorphism gates" status=true accepted="QIP 2027" %}</li>
+</ul>
 {% comment %}
 Homepage highlights are curated separately from the complete Publications list.
 {% endcomment %}
@@ -42,10 +42,10 @@ Homepage highlights are curated separately from the complete Publications list.
 <span class="research-anchor" id="quantum-algorithms" aria-hidden="true"></span><span class="research-anchor" id="quantum-architectures" aria-hidden="true"></span>
 <h3>Quantum algorithms and architectures</h3>
 <p>How should algorithms, error correction, and hardware be designed together? I study quantum computation as a co-design problem, developing algorithms and fault-tolerant protocols around the capabilities and constraints of the hardware that will run them. This perspective grew from my role as lead author of <em>Building Quantum Computers</em> and shapes my work on quantum simulation, cooling, and state preparation. For example, I helped design a teleportation-based neutral-atom architecture that exploits non-local connectivity and parallel control to remove entropy while processing logical information.</p>
-<div class="research-links" aria-label="Selected quantum algorithms and architectures work">
-<span class="evidence-link"><a href="https://www.cambridge.org/highereducation/books/building-quantum-computers/6A73C509D3E0F5F0A566A11F6A566A90#overview"><em>Building Quantum Computers</em></a> <span class="link-context">(Cambridge University Press, 2024)</span></span>
-{% include research-paper-link.html id="neutral-atom-architecture" label="Fault-tolerant neutral-atom architecture" status=true %}
-</div>
+<ul class="research-links research-papers" aria-label="Selected quantum algorithms and architectures work">
+<li><span class="evidence-link"><a href="https://www.cambridge.org/highereducation/books/building-quantum-computers/6A73C509D3E0F5F0A566A11F6A566A90#overview"><em>Building Quantum Computers</em></a> <span class="link-context">(Cambridge University Press, 2024)</span></span></li>
+<li>{% include research-paper-link.html id="neutral-atom-architecture" label="Fault-tolerant neutral-atom architecture" status=true %}</li>
+</ul>
 {% comment %}
 TODO: Add selected quantum-algorithms work here when ready to feature.
 Keep the complete Publications list unchanged when curating homepage highlights.
@@ -56,10 +56,10 @@ The empty spans above preserve existing links to the formerly separate themes.
 <span class="research-anchor" id="earlier-research" aria-hidden="true"></span>
 <h3>Quantum dynamics and thermodynamics</h3>
 <p>How do microscopic dynamics govern quantum information loss? I investigate the mechanisms governing entropy production, seeking physical structures that suppress or amplify decoherence. One important setting is dynamics constrained by conservation laws, where symmetries can fundamentally reshape thermalization. During my PhD, I helped establish noncommuting-charge physics as a distinct subfield, showing that noncommuting conserved quantities can enhance entanglement, generate critical phases in monitored quantum circuits, and remove dynamical structures that inhibit thermalization.</p>
-<div class="research-links" aria-label="Selected quantum dynamics and thermodynamics work">
-{% include research-paper-link.html id="nonstationary-dynamics" label="Effect on thermalization" status=true %}
-{% include research-paper-link.html id="noncommuting-charges-perspective" label="Perspective" status=true %}
-</div>
+<ul class="research-links research-papers" aria-label="Selected quantum dynamics and thermodynamics work">
+<li>{% include research-paper-link.html id="nonstationary-dynamics" label="Effect on thermalization" status=true %}</li>
+<li>{% include research-paper-link.html id="noncommuting-charges-perspective" label="Perspective" status=true %}</li>
+</ul>
 {% comment %}
 Keep only the Nature Communications paper and Nature Reviews Physics Perspective
 in this selected-work group. The other papers remain in the full bibliography.

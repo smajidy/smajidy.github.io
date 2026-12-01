@@ -18,6 +18,8 @@
   - J. M. Koh
   - S. Majidy
   arxiv_id: '2609.19250'
+  conferences:
+  - QIP 2027
 - id: phantom-codes
   year: 2026
   order: 100
@@ -40,8 +42,8 @@
   - label: Watch talk
     url: https://www.youtube.com/watch?v=fQXg3bLtQAI
   conferences:
-  - TQC 2026
   - QEC 2026
+  - TQC 2026
   - CQIQC-XI
 - id: neutral-atom-architecture
   year: 2026

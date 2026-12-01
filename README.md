@@ -15,8 +15,8 @@ Jekyll source for the GitHub Pages website at https://smajidy.github.io/.
 | `_data/navigation.yml` | Main navigation labels and destinations. |
 | `_config.yml` | Identity, social-profile links, share image and build settings. |
 | `assets/css/main.css` | Shared responsive styling. |
-| `assets/js/site-intro.js` | The opening animation: original choreography compressed to 1.75 seconds. |
+| `assets/js/site-intro.js` | The opening animation (original 1.75-second choreography). Currently switched off: its include is commented out in `_layouts/default.html`; uncomment it to restore. |
 | `assets/js/site-navigation.js` | Active homepage sections and separate-page links; the textbook/outreach feature maps to Home. |
 | `CV.pdf` | The downloadable CV. |
 
-The site retains the 860 px desktop column, original typeface declarations and navy palette, 2 pt profile-photo border, 2 pt textbook-cover border, sticky navigation and original opening-animation choreography (now 1.75 seconds). Display images use WebP derivatives; the originals remain in `images/` unchanged.
+The site retains the 860 px desktop column, original typeface declarations and navy palette, 2 pt profile-photo border, 2 pt textbook-cover border, sticky navigation and original opening-animation choreography (1.75 seconds; currently switched off, see `_layouts/default.html`). Display images use WebP derivatives; the originals remain in `images/` unchanged.
